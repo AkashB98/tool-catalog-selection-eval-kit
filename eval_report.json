@@ -1,0 +1,335 @@
+{
+  "results": [
+    {
+      "selector": "exact_name",
+      "catalog_size": 10,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 10,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 10,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "exact_name",
+      "catalog_size": 50,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.8,
+      "wrong_tool_rate": 0.2,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_email_draft"
+        },
+        {
+          "query": "Archive this email message into a folder for long term storage",
+          "correct_tool": "archive_email",
+          "picked": "archive_email_rule"
+        }
+      ]
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 50,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 50,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "exact_name",
+      "catalog_size": 200,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.8,
+      "wrong_tool_rate": 0.2,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_email_draft"
+        },
+        {
+          "query": "Archive this email message into a folder for long term storage",
+          "correct_tool": "archive_email",
+          "picked": "archive_email_rule"
+        }
+      ]
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 200,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 200,
+      "degraded": false,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "exact_name",
+      "catalog_size": 10,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 10,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 10,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "exact_name",
+      "catalog_size": 50,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.8,
+      "wrong_tool_rate": 0.2,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_email_draft"
+        },
+        {
+          "query": "Archive this email message into a folder for long term storage",
+          "correct_tool": "archive_email",
+          "picked": "archive_email_rule"
+        }
+      ]
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 50,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 50,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.9,
+      "wrong_tool_rate": 0.1,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_sms_message"
+        }
+      ]
+    },
+    {
+      "selector": "exact_name",
+      "catalog_size": 200,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.8,
+      "wrong_tool_rate": 0.2,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_email_draft"
+        },
+        {
+          "query": "Archive this email message into a folder for long term storage",
+          "correct_tool": "archive_email",
+          "picked": "archive_email_rule"
+        }
+      ]
+    },
+    {
+      "selector": "token_overlap",
+      "catalog_size": 200,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 1.0,
+      "wrong_tool_rate": 0.0,
+      "n_queries": 10,
+      "failures": []
+    },
+    {
+      "selector": "bm25",
+      "catalog_size": 200,
+      "degraded": true,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "top1_accuracy": 0.9,
+      "wrong_tool_rate": 0.1,
+      "n_queries": 10,
+      "failures": [
+        {
+          "query": "Send an email message to the recipients with a subject line about the project update",
+          "correct_tool": "send_email",
+          "picked": "send_sms_message"
+        }
+      ]
+    }
+  ],
+  "lint_correlation": {
+    "exact_name@50": {
+      "lint_score": 0.95,
+      "ambiguous_failure_rate": 0.6667,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    },
+    "token_overlap@50": {
+      "lint_score": 0.95,
+      "ambiguous_failure_rate": 0.0,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    },
+    "bm25@50": {
+      "lint_score": 0.95,
+      "ambiguous_failure_rate": 0.0,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    },
+    "exact_name@200": {
+      "lint_score": 0.9875,
+      "ambiguous_failure_rate": 0.6667,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    },
+    "token_overlap@200": {
+      "lint_score": 0.9875,
+      "ambiguous_failure_rate": 0.0,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    },
+    "bm25@200": {
+      "lint_score": 0.9875,
+      "ambiguous_failure_rate": 0.0,
+      "nonambiguous_failure_rate": 0.0,
+      "n_ambiguous_queries": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "catalog_sizes_present",
+      "passed": true,
+      "detail": "18 selector x size x condition cells"
+    },
+    {
+      "name": "recall_at_10_ge_recall_at_5",
+      "passed": true,
+      "detail": "monotonic recall"
+    },
+    {
+      "name": "small_catalog_perfect_bm25",
+      "passed": true,
+      "detail": "bm25@10 top1=1.0"
+    },
+    {
+      "name": "degraded_not_better_than_clean_bm25_200",
+      "passed": true,
+      "detail": "degraded <= clean at 200 for BM25"
+    },
+    {
+      "name": "lint_detects_ambiguity_at_50",
+      "passed": true,
+      "detail": "planted distractor pairs found"
+    },
+    {
+      "name": "lint_correlation_computed",
+      "passed": true,
+      "detail": "6 correlation cells"
+    },
+    {
+      "name": "wrong_tool_rate_complements_accuracy",
+      "passed": true,
+      "detail": "rates sum to 1"
+    }
+  ],
+  "n_checks": 7,
+  "all_passed": true
+}
