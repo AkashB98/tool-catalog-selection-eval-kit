@@ -1,0 +1,3 @@
+{"query":"Send an email to the team about the project update","picked_tool":"send_email","correct_tool":"send_email"}
+{"query":"Archive this email message into the storage folder","picked_tool":"send_email","correct_tool":"archive_email"}
+{"query":"Upload a file from local storage to the workspace","picked_tool":"upload_file","correct_tool":"upload_file"}
